@@ -2,8 +2,6 @@
 
 Uma API completa desenvolvida em Node.js + Express com documentação Swagger (OpenAPI 3.0).
 
-🚀 **Projeto atualizado em 21/11/2025**
-
 ## 📁 Estrutura do Projeto
 
 ```
